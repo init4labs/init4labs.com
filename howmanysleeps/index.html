@@ -179,7 +179,7 @@
       color: var(--muted);
       font-size: 0.96rem;
     }
-    #beta { scroll-margin-top: 90px; }
+    #whats-new, #beta { scroll-margin-top: 90px; }
     .beta-panel {
       padding: clamp(1.25rem, 4vw, 2rem);
       border: 1px solid rgba(255,122,0,0.35);
@@ -312,7 +312,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://apps.apple.com/gb/app/howmanysleeps-by-init4labs/id6760613173">Download on the App Store</a>
           <a class="btn btn-secondary" href="/howmanysleeps/getting-started/">Getting started</a>
-          <a class="btn btn-secondary" href="#beta">What’s new in the beta</a>
+          <a class="btn btn-secondary" href="#whats-new">What’s new in 1.1</a>
           <a class="btn btn-secondary" href="/support/howmanysleeps/">Get support</a>
           <a class="btn btn-secondary" href="/privacy/howmanysleeps/">Read privacy policy</a>
         </div>
@@ -334,12 +334,11 @@
       </div>
     </section>
 
-    <section id="beta" aria-labelledby="beta-title">
+    <section id="whats-new" aria-labelledby="release-title">
       <div class="wrap">
-        <div class="beta-panel">
-          <span class="eyebrow">Version 1.1 · In beta testing</span>
-          <h2 id="beta-title">What’s new in the beta</h2>
-          <p class="lead">More ways to plan familiar dates, share them with family and choose who can make changes. These features are being tested through TestFlight ahead of the next App Store update.</p>
+        <div class="beta-panel" id="beta">
+          <h2 id="release-title">What’s new in HowManySleeps 1.1</h2>
+          <p class="lead">Plan a whole holiday, count down to the last club session of term, or send a family visit to someone else’s countdown list.</p>
           <div class="grid">
             <article class="card">
               <h3>Repeats with an end date</h3>
@@ -351,7 +350,7 @@
             </article>
             <article class="card">
               <h3>Share an event copy</h3>
-              <p>Send an event link with an optional “Shared by” name. The recipient reviews it before adding their own copy. Event files still work.</p>
+              <p>Send an event link with an optional “Shared by” name. The recipient reviews it before adding their own copy. You can also share an event as a file. Later changes stay with the person who makes them.</p>
             </article>
             <article class="card">
               <h3>Add and edit, without deleting</h3>
@@ -362,9 +361,9 @@
               <p>The app keeps its dark appearance throughout, even when the device is set to light mode.</p>
             </article>
           </div>
-          <p class="beta-note"><strong>Already testing?</strong> When build 19 is available in TestFlight, update both devices. Choose <strong>Share Event Link</strong> and send it in Messages. On the other device, tap the link, review the event and tap <strong>Add Event</strong>.</p>
+          <p class="beta-note">To share a countdown, press and hold the event and tap <strong>Share Event</strong>. Choose <strong>Share Event Link</strong> and send it in Messages. On the other device, tap the link, review the event and tap <strong>Add Event</strong>.</p>
           <div class="actions">
-            <a class="btn btn-secondary" href="/support/howmanysleeps/">Share beta feedback</a>
+            <a class="btn btn-secondary" href="/howmanysleeps/getting-started/#share-event">How to share an event</a>
           </div>
         </div>
       </div>
@@ -404,14 +403,14 @@
         <div class="meta-panel">
           <h2>What the app supports</h2>
           <ul>
-            <li>One-off and repeating countdown events</li>
+            <li>One-off and repeating countdowns, including events that last several days</li>
             <li><a href="/howmanysleeps/getting-started/#sort-and-filter">Sort and filter your event list</a></li>
             <li>Colour palettes and custom colours</li>
             <li>Optional event icons</li>
             <li>Home Screen and Lock Screen widgets</li>
             <li>Daily reminder summaries for upcoming events</li>
             <li>Optional iCloud event sync and backup export/import</li>
-            <li>Optional PIN editing protection with Full Editing, Add Events Only and Viewing Only modes</li>
+            <li>Optional PIN editing protection with Full Editing, Add and Edit, Add Events Only and Viewing Only modes</li>
             <li>Upcoming, Past and All views, including earlier scheduled repeating dates</li>
           </ul>
         </div>
@@ -420,7 +419,7 @@
           <ul>
             <li>Status: available on the App Store</li>
             <li>Price: free, with no in-app purchases</li>
-            <li>Available region: United Kingdom</li>
+            <li><a href="https://apps.apple.com/gb/app/howmanysleeps-by-init4labs/id6760613173">UK App Store listing</a></li>
             <li>Platform: iPhone and iPad</li>
             <li>Minimum OS: iOS / iPadOS 18.0</li>
             <li>No HowManySleeps account required; iCloud sync uses your Apple Account</li>

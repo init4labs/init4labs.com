@@ -70,7 +70,7 @@
       <div class="crumb"><a href="/">Init4Labs</a> / <a href="/howmanysleeps/">HowManySleeps</a> / Privacy policy</div>
       <h1>HowManySleeps privacy policy</h1>
       <p class="lead">
-        Last updated: 23 October 2026. This policy describes HowManySleeps version 1.0 for iPhone and iPad.
+        Last updated: 7 December 2026. This policy describes HowManySleeps version 1.1 for iPhone and iPad.
       </p>
     </div>
   </header>
@@ -79,15 +79,15 @@
     <div class="wrap">
       <section class="panel">
         <h2>1. Introduction</h2>
-        <p>This policy describes HowManySleeps version 1.0 for iPhone and iPad. HowManySleeps is published by Init4Labs. Contact us at <a href="mailto:hello@init4labs.com">hello@init4labs.com</a>.</p>
+        <p>This policy describes HowManySleeps version 1.1 for iPhone and iPad. HowManySleeps is published by Init4Labs. Contact us at <a href="mailto:hello@init4labs.com">hello@init4labs.com</a>.</p>
       </section>
 
       <section class="panel">
         <h2>2. Data used by the app</h2>
-        <p>HowManySleeps uses the event information you save, including event titles, calendar dates, repeat settings, colour and symbol choices, event identifiers and ordering information, to display and organise your countdowns.</p>
+        <p>HowManySleeps uses the event information you save, including event titles, calendar dates, durations, repeat settings and optional end dates, sharing names, colour and symbol choices, event identifiers and ordering information, to display and organise your countdowns.</p>
         <p>It also uses app preferences such as palettes, view filters and reminder settings. If you enable PIN protection, it uses a salted PIN hash, editing permissions, failed-attempt count and temporary lockout information stored in the device’s Keychain.</p>
-        <p>Events from earlier beta versions, or event backups you import, may also contain creator names, roles, creator or household identifiers and an avatar image. Existing creator names and avatars can appear on event cards. Version 1.0 does not provide a photo-library picker, camera or profile-creation flow.</p>
-        <p>Older beta events may retain an unused timetable-link field in local storage or iCloud until you delete those events. Version 1.0 does not display or open that link, import content from Widgit Online, or include a timetable share extension. Current backup exports omit timetable links, and restore ignores any such fields in a backup.</p>
+        <p>Events from earlier beta versions, or event backups you import, may also contain creator names, roles, creator or household identifiers and an avatar image. Existing creator names and avatars can appear on event cards. Version 1.1 does not provide a photo-library picker, camera or profile-creation flow.</p>
+        <p>Older beta events may retain an unused timetable-link field in local storage or iCloud until you delete those events. Version 1.1 does not display or open that link, import content from Widgit Online, or include a timetable share extension. Current backup exports omit timetable links, and restore ignores any such fields in a backup.</p>
       </section>
 
       <section class="panel">
@@ -112,7 +112,8 @@
 
       <section class="panel">
         <h2>6. Backups and sharing</h2>
-        <p>You can export or import a backup through the system file interface. Current format-2 backups contain readable event details and any retained creator information or avatar image. They do not contain your app PIN or its Keychain record.</p>
+        <p>When you choose Share Event Link or Share Event File, the link or file contains the event title, schedule, colour, optional icon and any sharing name you include. Anyone with a copy can read or forward those details. In a share link, the event details follow the # character and are processed on the receiving device. The recipient chooses whether to save an independent copy. Editing or deleting your event leaves their copy in place.</p>
+        <p>You can export or import a backup through the system file interface. Current format-4 backups contain readable event details and any retained creator information or avatar image. They do not contain your app PIN or its Keychain record.</p>
         <p>The app does not encrypt JSON backups. Save them in a private location and choose carefully where you share them. A storage provider or recipient you choose may receive a copy under its own terms and privacy policy. HowManySleeps does not automatically send backups to Init4Labs.</p>
         <p>Restore from a Backup replaces current events, including their copies on synchronised devices. Use Save a Backup first if you want to keep a copy of your existing events. Both options are in Settings → Backups &amp; Your Events.</p>
       </section>
