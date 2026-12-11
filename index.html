@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Init4Labs | HowManySleeps, Station Keeper and practical app experiments</title>
-  <meta name="description" content="Init4Labs builds practical apps, including HowManySleeps, inspired by children and adults with special educational needs (SEN)." />
+  <title>Init4Labs | HowManySleeps, Station Keeper and HueBar</title>
+  <meta name="description" content="Explore practical apps from Init4Labs. HowManySleeps is on the App Store, with Station Keeper in beta for iPhone and iPad and HueBar in beta for Mac." />
   <meta name="theme-color" content="#0f3b6d" />
 
   <meta property="og:title" content="Init4Labs" />
@@ -386,9 +386,13 @@
       font-size: 1.05rem;
     }
 
+    #projects {
+      scroll-margin-top: 5.25rem;
+    }
+
     .cards {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1rem;
       margin-top: 1.6rem;
     }
@@ -656,7 +660,7 @@
         <div>
           <div class="eyebrow">
             <span class="eyebrow-dot"></span>
-            Home of HowManySleeps, Station Keeper and future lab-built products
+            Home of HowManySleeps, Station Keeper and HueBar
           </div>
 
           <h1>Building useful apps alongside Init4theLongHaul.</h1>
@@ -672,6 +676,7 @@
             <a class="btn btn-primary" href="https://apps.apple.com/app/howmanysleeps-by-init4labs/id6760613173">Download HowManySleeps</a>
             <a class="btn btn-secondary" href="/howmanysleeps/">Explore HowManySleeps</a>
             <a class="btn btn-secondary" href="/station-keeper/">Preview Station Keeper beta</a>
+            <a class="btn btn-secondary" href="/huebar/">Preview HueBar beta</a>
           </div>
 
           <div class="hero-stats">
@@ -712,6 +717,10 @@
               <div class="feature-item">
                 <div class="feature-dot"></div>
                 <span>Station Keeper is in beta on iPhone and iPad. Keep a diary of train journeys and station visits across Great Britain.</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-dot"></div>
+                <span>HueBar is in beta for Mac. Control Philips Hue lights and scenes from the menu bar.</span>
               </div>
               <div class="feature-item">
                 <div class="feature-dot"></div>
@@ -763,6 +772,18 @@
             <div class="card-links">
               <a class="card-link" href="/station-keeper/">Explore the Station Keeper beta →</a>
               <a class="card-link" href="https://www.init4thelonghaul.com/the-all-line-rover-seven-days-across-britain-by-rail/" target="_blank" rel="noopener">Read the trip story →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><img src="/assets/huebar/app-icon.png" alt="" width="48" height="48" loading="lazy" decoding="async" /></div>
+            <h3>HueBar</h3>
+            <p>
+              Control Philips Hue rooms, lights and scenes from your Mac’s menu bar. Pin the controls you use most to Favourites for one-click access.
+            </p>
+            <div class="tag">In beta · Mac</div>
+            <div class="card-links">
+              <a class="card-link" href="/huebar/">Explore the HueBar beta →</a>
             </div>
           </article>
 
