@@ -186,6 +186,110 @@
       font-size: 0.96rem;
     }
     #whats-new, #beta { scroll-margin-top: 90px; }
+    #beta {
+      margin: 1.5rem 0;
+      padding: clamp(2.5rem, 5vw, 4.5rem) 0;
+      background: #141b3e;
+      border-block: 1px solid var(--border);
+    }
+    .preview-layout {
+      display: grid;
+      align-items: center;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 6vw, 5rem);
+    }
+    .preview-kicker {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: #ffda8f;
+      font: 700 1rem/1.45 var(--font-brand);
+    }
+    .preview-kicker img {
+      border-radius: 23%;
+      box-shadow: 0 0 0 1px #ffffff30;
+    }
+    #beta h2 {
+      margin: 1.4rem 0 0;
+      font-size: clamp(2.25rem, 4.5vw, 3.65rem);
+      line-height: 1.09;
+      letter-spacing: -0.045em;
+      text-wrap: balance;
+    }
+    #beta .lead { color: #d6def8; }
+    #beta strong { color: white; }
+    .preview-status {
+      margin: 1.6rem 0 0;
+      padding-top: 1.2rem;
+      border-top: 1px solid #ffffff30;
+      color: #c2cdef;
+    }
+    .preview-status a { color: #ffda8f; text-decoration: underline; text-underline-offset: 3px; }
+    .devices {
+      min-width: 0;
+      width: min(100%, 29rem);
+      justify-self: center;
+      border: 0;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+    }
+    .devices input, .devices legend {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+    }
+    .devices label {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      width: min(42%, 7rem);
+      border-radius: 100px;
+      border: 1px solid #ffffff45;
+      color: #f4f7ff;
+      font: 600 1rem var(--font-brand);
+      cursor: pointer;
+    }
+    .devices label:first-of-type { margin-right: 0.4rem; }
+    .devices label:hover { border-color: #ffda8f; }
+    .devices input:checked + label { color: #141b3e; background: #ffda8f; }
+    .devices input:focus-visible + label { outline: 3px solid white; outline-offset: 4px; }
+    .device-shots {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 5%;
+      margin-top: 1.75rem;
+    }
+    #preview-phone:checked ~ .phone-shots,
+    #preview-pad:checked ~ .pad-shot { display: flex; }
+    .device-shots a {
+      display: block;
+      width: 47.5%;
+      border-radius: 13% / 6%;
+      box-shadow: 0 0 0 4px #4a5375, 0 14px 32px #060b2180;
+      cursor: zoom-in;
+    }
+    .pad-shot a { width: 70.82%; border-radius: 5% / 3.45%; }
+    .device-shots img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .topbar { z-index: 2; }
+    @media (prefers-reduced-motion: no-preference) {
+      .devices label { transition: background-color 160ms, color 160ms, border-color 160ms; }
+      .device-shots a { transition: transform 160ms; }
+      .device-shots a:is(:hover, :focus-visible) { transform: translateY(-3px); }
+    }
+    @media (max-width: 820px) {
+      .preview-layout { grid-template-columns: minmax(0, 1fr); max-width: 34rem; }
+      .devices { width: min(96%, 25rem); }
+    }
+    .meta-panel { overflow-wrap: anywhere; }
+    @media (max-width: 400px) {
+      h1 { font-size: min(2.6rem, 11.5vw); }
+      .dot { flex: none; }
+    }
     .beta-panel {
       padding: clamp(1.25rem, 4vw, 2rem);
       border: 1px solid rgba(255,122,0,0.35);
@@ -318,6 +422,7 @@
         <div class="actions">
           <a class="btn btn-primary" href="https://apps.apple.com/app/howmanysleeps-by-init4labs/id6760613173">Download on the App Store</a>
           <a class="btn btn-secondary" href="/howmanysleeps/getting-started/">Getting started</a>
+          <a class="btn btn-secondary" href="#beta">Preview the 1.2 beta</a>
           <a class="btn btn-secondary" href="#whats-new">What’s new in 1.1</a>
           <a class="btn btn-secondary" href="/support/howmanysleeps/">Get support</a>
           <a class="btn btn-secondary" href="/privacy/howmanysleeps/">Read privacy policy</a>
@@ -340,9 +445,44 @@
       </div>
     </section>
 
+    <section id="beta" aria-labelledby="preview-title">
+      <div class="wrap preview-layout">
+        <div>
+          <div class="preview-kicker">
+            <img src="/assets/howmanysleeps/moonrise.png" alt="New app icon with a golden crescent moon" width="64" height="64" loading="lazy" />
+            <span>Coming soon<br /> HowManySleeps 1.2 beta</span>
+          </div>
+          <h2 id="preview-title">One countdown at a time</h2>
+          <p class="lead">How many sleeps until the seaside? Tap the trip to see the answer. With seven sleeps or fewer, you can show one moon for each night.</p>
+          <p class="lead">Keep familiar colours or choose a simpler view. On iPad, tap <strong>Show on its own</strong> to hide the list and editing controls.</p>
+          <p class="preview-status">The beta is coming to TestFlight first. <a href="#whats-new">See what’s in 1.1</a></p>
+        </div>
+        <fieldset class="devices">
+          <legend>Choose a device to preview the beta</legend>
+          <input type="radio" name="preview-device" id="preview-phone" checked />
+          <label for="preview-phone">iPhone</label>
+          <input type="radio" name="preview-device" id="preview-pad" />
+          <label for="preview-pad">iPad</label>
+          <div class="device-shots phone-shots">
+            <a href="/assets/howmanysleeps/beta-upcoming.jpg">
+              <img src="/assets/howmanysleeps/beta-upcoming.jpg" alt="Enlarge the iPhone list showing Seaside trip first, with 3 sleeps to go." width="624" height="1350" loading="lazy" />
+            </a>
+            <a href="/assets/howmanysleeps/beta-countdown.jpg">
+              <img src="/assets/howmanysleeps/beta-countdown.jpg" alt="Enlarge the dark iPhone countdown with 3 golden moons for 3 sleeps and a picture of the coast." width="624" height="1350" loading="lazy" />
+            </a>
+          </div>
+          <div class="device-shots pad-shot">
+            <a href="/assets/howmanysleeps/beta-ipad.jpg">
+              <img src="/assets/howmanysleeps/beta-ipad.jpg" alt="Enlarge the iPad view of Seaside trip with a large 3, the trip dates and no editing controls." width="1000" height="1451" loading="lazy" />
+            </a>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
     <section id="whats-new" aria-labelledby="release-title">
       <div class="wrap">
-        <div class="beta-panel" id="beta">
+        <div class="beta-panel">
           <h2 id="release-title">What’s new in HowManySleeps 1.1</h2>
           <p class="lead">Plan a whole holiday, count down to the last club session of term, or send a family visit to someone else’s countdown list.</p>
           <div class="grid">
