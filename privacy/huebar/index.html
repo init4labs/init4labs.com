@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>House Lights 4 Hue privacy policy | Init4Labs</title>
+  <meta name="description" content="How House Lights 4 Hue handles your lights, webcam, saved preferences and optional AI connections on macOS.">
+  <link rel="canonical" href="https://init4labs.com/privacy/huebar/">
+  <meta name="theme-color" content="#141321">
+  <link rel="icon" href="/assets/huebar/app-icon.png" type="image/png">
+  <link rel="stylesheet" href="/huebar/huebar.css">
+  <link rel="stylesheet" href="/privacy/huebar/privacy.css">
+</head>
+<body>
+  <a class="skip" href="#policy">Skip to the policy</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/" aria-label="Init4Labs home"><img src="/init4labs-logo-horizontal.png" alt="Init4Labs" width="122" height="36"></a>
+      <a class="home-link" href="/huebar/">Back to the app <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="policy">
+    <div class="hero">
+      <div class="wrap policy-head">
+        <div class="product">
+          <img src="/assets/huebar/app-icon.png" width="56" height="56" alt="">
+          <div>
+            <p class="status">House Lights 4 Hue</p>
+            <p class="date">Updated <time datetime="2026-12-17">17 December 2026</time></p>
+          </div>
+        </div>
+        <h1>Privacy policy</h1>
+        <p class="lead">Your Mac talks directly to your Hue Bridges. Init4Labs doesn’t receive your lighting data or camera images through the app. If you connect an AI client, it can receive information about your lights.</p>
+      </div>
+    </div>
+    <div class="wrap reading">
+      <nav aria-label="On this page">
+        <p>On this page</p>
+        <a href="#lights">Your lighting setup</a>
+        <a href="#camera">Webcam checks</a>
+        <a href="#ai">AI clients and MCP</a>
+        <a href="#storage">Storage and removal</a>
+        <a href="#support">Support and website</a>
+        <a href="#rights">Your rights and contact</a>
+      </nav>
+      <article aria-label="How we handle your information">
+        <section id="lights">
+          <h2>Your lighting setup</h2>
+          <p>Init4Labs provides House Lights 4 Hue for macOS and its optional local MCP helper. You don’t need an Init4Labs account. The app and helper have no advertising or analytics SDKs.</p>
+          <p>With local network access, the app looks for nearby bridges. You can also enter a bridge address. When you press the bridge’s link button and pair it, the bridge issues an application key. Your Mac stores that key, the bridge identifier and its address in your login Keychain.</p>
+          <p>The app reads names, identifiers, group membership, scenes and light settings to show your home and carry out your commands. It sends changes directly to the paired bridge over HTTPS. Philips Hue’s own products and services have their own privacy terms.</p>
+        </section>
+        <section id="camera">
+          <h2>Webcam checks</h2>
+          <p>Webcam optimisation is optional. It uses the built-in camera when you start a check in the app or request one through a connected AI client. macOS asks for camera permission. You can use the other lighting controls without it.</p>
+          <p>While the lights change, the Mac locates one face in the frame and compares brightness on each side with the background. It uses these measurements to adjust the lights. It does not identify you, create a face profile, record audio, save images or send frames or face coordinates to an AI client.</p>
+          <p>The camera stops when the check ends. In the menu, choose <strong>Stop and restore lights</strong> to cancel. You can withdraw camera access in <strong>System Settings → Privacy &amp; Security → Camera</strong>. Check permissions for the app and the software you use to run the helper.</p>
+        </section>
+        <section id="ai">
+          <h2>AI clients and MCP</h2>
+          <p>If you connect the helper through the Model Context Protocol (MCP), your AI client can read your lighting setup and change it, even when the menu bar app is closed. Tool results can include room, zone, light and scene names, identifiers, bridge addresses, favourites and light settings. A webcam check returns the group, light levels and which lights were switched off.</p>
+          <p><strong>Your AI client may send requests and results to its provider.</strong> Names and addresses can reveal details about your home. Review the client’s permissions, privacy settings and retention policy before connecting. The helper does not return your bridge application key.</p>
+          <p>Remove or disable the helper in your AI client to stop future access through that connection. Use the client’s own controls to manage previous conversations and tool results.</p>
+        </section>
+        <section id="storage">
+          <h2>Storage and removal</h2>
+          <ul>
+            <li><strong>Pairings.</strong> Choose <strong>••• → Forget Bridge</strong> to remove a saved connection from the Mac. Manage the bridge’s own authorisations separately through Philips Hue.</li>
+            <li><strong>Favourites and settings.</strong> Favourite identifiers stay in the app’s local support folder. Preferences include your menu layout, icon, notch choice and whether you’ve viewed the notices. They remain until changed or removed. Remove favourites in the menu before forgetting a bridge.</li>
+            <li><strong>Notch activity.</strong> When enabled, the app and helper share the latest lighting change through a local cache. The change can include a name and a setting. It can trigger a readout for five seconds after it’s written. The file can remain until replaced, cleared by macOS or removed when you disable the notch.</li>
+            <li><strong>Scenes.</strong> Saved scenes live on your bridge until you change or delete them. Removing the app doesn’t erase bridge scenes, Keychain items, preferences, local support files or copies in backups.</li>
+          </ul>
+        </section>
+        <section id="support">
+          <h2>Support and website</h2>
+          <p>If you email us, Init4Labs receives your contact details, message and any attachments you choose to send. Please leave out bridge keys and private network details. We use this information to respond and resolve your enquiry. We keep correspondence for as long as we need it for that enquiry, related follow-up or legal obligations.</p>
+          <p>Opening a website link sends normal web request details, such as your IP address, browser information and the requested page, to the site’s host. The app adds no lighting information to the privacy link. <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> helps deliver and protect this site.</p>
+          <p>Init4Labs is responsible for the personal information it handles for support and site operation. We rely on our legitimate interests in answering requests and running a secure website. Our email and hosting providers process information for those purposes and may handle it outside the UK. Contact us for details of applicable safeguards. We do not sell your personal information.</p>
+        </section>
+        <section id="rights">
+          <h2>Your rights and contact</h2>
+          <p>You can ask us to access, correct, restrict or delete information we hold about you, or object to how we use it. Depending on the circumstances, you may also have the right to transfer your information. We cannot retrieve data stored only on your Mac or bridge.</p>
+          <p>Email <a href="mailto:hello@init4labs.com">hello@init4labs.com</a> with a question, request or complaint. You can also raise a concern with the <a href="https://ico.org.uk/make-a-complaint/">UK Information Commissioner’s Office</a> or your local data protection authority.</p>
+          <p>We’ll update this page and the date above if these practices change.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a href="/">Init4Labs</a>
+      <a href="/huebar/">House Lights 4 Hue</a>
+    </div>
+  </footer>
+</body>
+</html>
